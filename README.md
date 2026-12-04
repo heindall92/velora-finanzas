@@ -100,4 +100,4 @@ antiguas y el color de la tarjeta.
 
 ## Licencia
 
-MIT.
+Licencia propietaria, todos los derechos reservados. Véase [LICENSE](LICENSE).
